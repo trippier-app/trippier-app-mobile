@@ -1,0 +1,20 @@
+node_modules
+android/build
+android/app/build
+android/.gradle
+ios/Pods
+ios/build
+
+# Not needed in the build context
+.git
+.github
+.idea
+.vscode
+*.md
+Dockerfile*
+.dockerignore
+Makefile
+coverage
+
+# NOTE: .env is deliberately NOT ignored — react-native-dotenv reads it at
+# bundle time, so the APK build needs it in the context.
